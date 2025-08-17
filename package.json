@@ -1,0 +1,14 @@
+{
+  "name": "microservices-monorepo-advanced",
+  "private": true,
+  "version": "0.0.1",
+  "workspaces": [
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "start:auth": "pnpm --filter auth-service start:dev",
+    "start:product": "pnpm --filter product-service start:dev",
+    "start:dev": "concurrently \"pnpm --filter auth-service start:dev\" \"pnpm --filter product-service start:dev\""
+  }
+}

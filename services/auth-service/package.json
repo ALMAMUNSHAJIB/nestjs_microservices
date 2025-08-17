@@ -1,0 +1,33 @@
+{
+  "name": "auth-service",
+  "version": "0.0.1",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "build": "nest build"
+  },
+  "dependencies": {
+    "@micro/shared": "workspace:*",
+    "@nestjs/common": "*",
+    "@nestjs/core": "*",
+    "@nestjs/mapped-types": "*",
+    "@nestjs/mongoose": "^11.0.3",
+    "@nestjs/platform-express": "*",
+    "@typegoose/typegoose": "*",
+    "bcrypt": "^6.0.0",
+    "class-transformer": "*",
+    "class-validator": "*",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.1",
+    "reflect-metadata": "*",
+    "rxjs": "*"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "*",
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "ts-node": "*",
+    "typescript": "*"
+  }
+}

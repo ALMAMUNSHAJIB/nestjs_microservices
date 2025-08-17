@@ -1,0 +1,28 @@
+{
+  "name": "product-service",
+  "version": "0.0.1",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "build": "nest build"
+  },
+  "dependencies": {
+    "@nestjs/common": "*",
+    "@nestjs/core": "*",
+    "@nestjs/platform-express": "*",
+    "reflect-metadata": "*",
+    "rxjs": "*",
+    "mongoose": "*",
+    "@typegoose/typegoose": "*",
+    "jsonwebtoken": "*",
+    "class-validator": "*",
+    "class-transformer": "*",
+    "@micro/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "*",
+    "ts-node": "*",
+    "typescript": "*"
+  }
+}

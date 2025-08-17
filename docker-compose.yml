@@ -1,0 +1,32 @@
+
+version: '3.8'
+services:
+  mongo:
+    image: mongo:6
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: example
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  auth-service:
+    build: ./services/auth-service
+    env_file: ./services/auth-service/.env
+    ports:
+      - "3001:3001"
+    depends_on:
+      - mongo
+
+  product-service:
+    build: ./services/product-service
+    env_file: ./services/product-service/.env
+    ports:
+      - "3002:3002"
+    depends_on:
+      - mongo
+
+volumes:
+  mongo-data:
